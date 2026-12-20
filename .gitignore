@@ -1,0 +1,14 @@
+.env
+.env.*
+*.pem
+*.key
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+.terraform/
+kubeconfig
+secrets.yaml
+credentials.json
+.idea/
+.vscode/
